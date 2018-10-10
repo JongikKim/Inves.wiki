@@ -14,7 +14,7 @@ For example, the following command runs Inves on the AIDS dataset for each thres
 
 >inves 3 AID2DA99.sdz
 
-Inves outputs total query time, total number of candidates, and total number of results.
-It does not output or save result graphs. 
+For each threshold, Inves outputs total query time, total number of candidates, and total number of results.
+It does not output or save result graphs.
 
 The results are saved in simsearch::res_vec (refer to include/simsearch.h and simsearch::run() in src/simsearch.cpp) as the form of indices of DataSet::data (refer to include/dataset.h).
